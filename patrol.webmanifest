@@ -1,0 +1,1 @@
+{"name":"AMS Daily Patrol","short_name":"AMS Patrol","start_url":"./#/patrol","scope":"./","display":"standalone","theme_color":"#142637","background_color":"#f5f6f8","icons":[{"src":"patrol.svg","sizes":"any","type":"image/svg+xml"}]}
