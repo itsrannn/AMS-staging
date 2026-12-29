@@ -1,7 +1,7 @@
 const prefix="ams-patrol-"+self.registration.scope+"-"
-const cacheName=prefix+"index-DGvEoxfc.js"
+const cacheName=prefix+"index-NyKt2x_X.js"
 const shell=new URL("./",self.registration.scope).href
-const files=new Set(["assets/index-Da8Wq2d-.css","assets/Tracker-DlyC3Ln5.css","assets/patrol-CVtoKwAD.css","assets/Internal-DNI2aj80.css","assets/CloudPanel-CGnAg0B9.css","assets/index-DGvEoxfc.js","assets/StagingWorkspace-DBXy54qn.js","assets/Tracker-k_WD4rCv.js","assets/Patrol-D7zgaPuD.js","assets/chevron-right-B6UcD0N4.js","assets/patrol-ZTVus5f5.js","assets/Internal-BArV4Nd6.js","assets/CloudPanel-C_stMe5T.js","assets/storage-XfOvuyae.js","assets/model-xjbVB7O4.js","assets/showcase-B8q5hRrd.js","assets/report-CVipsMnU.js","assets/exceljs.min-CHza-Aki.js","assets/demo-DIVw6LJn.js","assets/dist-DU8mjiW6.js","assets/html2canvas.esm-DXEQVQnt.js","assets/purify.es-CvZeefXj.js","assets/index.es-DVNpk7e_.js","patrol.svg","patrol.webmanifest"].map(path=>new URL(path,shell).href))
+const files=new Set(["assets/index-CT59XimV.css","assets/Tracker-DlyC3Ln5.css","assets/patrol-CVtoKwAD.css","assets/Internal-DNI2aj80.css","assets/CloudPanel-CGnAg0B9.css","assets/index-NyKt2x_X.js","assets/StagingWorkspace-CdIn6J3j.js","assets/Tracker-Bo8qlbNx.js","assets/Patrol-Rjj2k5Oy.js","assets/chevron-right-DtwtjbeZ.js","assets/patrol-ZTVus5f5.js","assets/Internal-D4_yLYwd.js","assets/CloudPanel-CX7MNzjj.js","assets/storage-DozHADo8.js","assets/model-xjbVB7O4.js","assets/showcase-D1SrbOcr.js","assets/report-yNixbiOB.js","assets/exceljs.min-CwpyP7Oz.js","assets/demo-COoAQBJR.js","assets/dist-DU8mjiW6.js","assets/html2canvas.esm-DXEQVQnt.js","assets/purify.es-CvZeefXj.js","assets/index.es-B_56o1Z8.js","patrol.svg","patrol.webmanifest"].map(path=>new URL(path,shell).href))
 self.addEventListener("install",event=>event.waitUntil((async()=>{
  const cache=await caches.open(cacheName)
  await cache.addAll([shell,...files].map(url=>new Request(url,{cache:"reload"})))
